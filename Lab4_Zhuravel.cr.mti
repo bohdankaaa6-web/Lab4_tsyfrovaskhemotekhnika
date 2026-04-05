@@ -1,0 +1,8 @@
+{C:/altera/13.1/MS/lab4_Zhuravel.v (logic_formulas)} {1 {vlog -work work {C:/altera/13.1/MS/lab4_Zhuravel.v (logic_formulas)}
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module logic_formulas
+
+Top level modules:
+	logic_formulas
+
+} {} {}}
